@@ -5,21 +5,20 @@
 # Product Vision
 FinSight empowers individuals and small businesses to make informed financial decisions by providing a simple, intuitive, and visual way to track accounts, monitor spending, and understand cash flow.
 
-# Features
-# Tech Stack
+## Overview
 
-# Architecture Decisions
+## Why I built this project
 
-# Project Structure
+## Product Vision
 
-# Getting Started
+## Features
 
-# Available Scripts
+## Architecture
 
-# Screenshots (later)
+## Tech Stack
 
-# Roadmap
+## Tech Stack
 
-# Lessons Learned
+## Getting Started
 
-# Future Improvements
+## Roadmap
